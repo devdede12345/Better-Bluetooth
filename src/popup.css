@@ -1,0 +1,68 @@
+html,
+body {
+  margin: 0;
+  background: transparent;
+  overflow: hidden;
+  font-family: -apple-system, "Segoe UI Variable", "Segoe UI", system-ui,
+    "Microsoft YaHei", sans-serif;
+  color: #fff;
+}
+
+.popup-body {
+  padding: 12px;
+}
+
+.popup-card {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  background: rgba(28, 30, 38, 0.92);
+  backdrop-filter: blur(24px) saturate(140%);
+  -webkit-backdrop-filter: blur(24px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.4);
+  animation: pop-in 0.32s cubic-bezier(0.2, 0.9, 0.25, 1.1);
+}
+
+.popup-icon {
+  font-size: 36px;
+  text-align: center;
+}
+
+.popup-name {
+  font-size: 15px;
+  font-weight: 600;
+}
+.popup-meta {
+  font-size: 11px;
+  color: #a8adba;
+  margin-top: 2px;
+}
+
+.popup-cta {
+  background: #4f8cff;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.popup-cta:hover {
+  background: #6fa3ff;
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-12px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}

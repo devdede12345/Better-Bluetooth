@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BT Quick Connect</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="title">
+        <span class="dot" id="radio-dot"></span>
+        <h1>蓝牙快捷连接</h1>
+      </div>
+      <div class="actions">
+        <button id="refresh-btn" title="刷新设备列表">↻</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="filters">
+        <input id="search" type="search" placeholder="搜索设备…" autocomplete="off" />
+        <label class="toggle">
+          <input type="checkbox" id="force-a2dp" />
+          <span>强制 A2DP（高音质）</span>
+        </label>
+      </section>
+
+      <ul id="device-list" class="device-list">
+        <li class="empty">加载中…</li>
+      </ul>
+    </main>
+
+    <footer class="status-bar">
+      <span id="status-text">就绪</span>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

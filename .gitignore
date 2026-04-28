@@ -1,0 +1,12 @@
+node_modules
+dist
+.vite
+*.log
+
+# Rust
+src-tauri/target
+src-tauri/gen
+**/Cargo.lock.bak
+
+# Tauri-generated
+src-tauri/icons/*.icns
